@@ -2,7 +2,9 @@
 
 Backend & AI engineer. I build systems that run in production, not just in demos: AI pipelines, reliable distributed backends, and email security.
 
-For the past 3.5 years I've been the sole backend engineer at [BrandsGateway](https://brandsgateway.com), a B2B luxury fashion marketplace. I own the pipeline that imports products from 15+ international vendors and runs them through GPT-4 to clean and write content for 10,000+ SKUs a day. It recovers from failures on its own, isolates state per product, keeps versioned rollback on S3, and logs everything to Graylog so I can see what broke before anyone else notices.
+I'm a Software Engineer (Integrations) at Rinkit, where I build marketplace integrations for the company's in-house ERP, starting with Shopify: .NET, PostgreSQL, Hangfire and React, with idempotent webhooks, reconciliation and rate-limit handling.
+
+Before that I was the sole backend engineer at [BrandsGateway](https://brandsgateway.com), a B2B luxury fashion marketplace, from April 2023 to December 2026. I built the LLM-powered pipeline (GPT-4o) that imports products from 15+ international vendors and cleans and writes content for 10,000+ SKUs a day. It recovers from failures on its own, isolates state per product, keeps versioned rollback on S3-compatible storage, and logs everything to Graylog.
 
 That code is private, so what you see here is mostly what I build on the side.
 
@@ -25,10 +27,10 @@ That code is private, so what you see here is mostly what I build on the side.
 
 ## Stack
 
-- **Backend:** Go, TypeScript / Node.js, PHP / Laravel, Python, Java / Spring Boot
+- **Backend:** Go, TypeScript / Node.js, C# / .NET, PHP / Laravel, Python, Java / Spring Boot
 - **Data and queues:** Redis Streams, MariaDB / MySQL, PostgreSQL, SQLite, Prisma
 - **Security:** SPF / DKIM / DMARC, MIME parsing, phishing detection, fuzz testing, row-level security
-- **Infra:** Docker, GitHub Actions, Prometheus, Grafana, Graylog, AWS (S3, Lambda), Vercel, Railway, Node-RED
+- **Infra:** Docker, GitHub Actions, Prometheus, Grafana, Graylog, S3-compatible storage, Vercel, Railway, Node-RED
 - **AI:** OpenAI, Groq, Gemini, Vercel AI SDK, schema-constrained structured output, evaluation on dev/holdout data
 - **Frontend / mobile:** React, Next.js, React Native, Expo
 
@@ -38,6 +40,6 @@ I think about failure modes before features: what happens when the vendor feed i
 
 ## Get in touch
 
-Open to backend and email-security engineering roles: hybrid or on-site in Skopje, or remote in the EU.
+Open to interesting backend, full-stack and AI engineering work, remote worldwide (CET).
 
 [Portfolio](https://gligorcogligorov.vercel.app) · [LinkedIn](https://linkedin.com/in/gligorco-gligorov-11b282289) · ggligorov1709@yahoo.com
