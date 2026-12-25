@@ -2,7 +2,7 @@
 
 Backend & AI engineer. I build systems that run in production, not just in demos: AI pipelines, reliable distributed backends, and email security.
 
-I'm a Software Engineer (Integrations) at Rinkit, where I build marketplace integrations for the company's in-house ERP, starting with Shopify: .NET, PostgreSQL, Hangfire and React, with idempotent webhooks, reconciliation and rate-limit handling.
+I'm a Software Engineer (Integrations) at Rinkit, where I build sales-channel integrations for an in-house order and warehouse ERP (.NET, PostgreSQL, React). I shipped the Shopify integration to production in my first three weeks: OAuth onboarding, order and SKU sync over GraphQL, webhooks with scheduled reconciliation, refunds with duplicate-send protection, and a distributed rate limiter on Valkey. Next up: Mirakl marketplaces.
 
 Before that I was the sole backend engineer at [BrandsGateway](https://brandsgateway.com), a B2B luxury fashion marketplace, from April 2023 to December 2026. I built the LLM-powered pipeline (GPT-4o) that imports products from 15+ international vendors and cleans and writes content for 10,000+ SKUs a day. It recovers from failures on its own, isolates state per product, keeps versioned rollback on S3-compatible storage, and logs everything to Graylog.
 
@@ -25,10 +25,15 @@ That code is private, so what you see here is mostly what I build on the side.
 
 [VitalLink](https://github.com/GligorcoGligorov/VitalLink): remote patient monitoring app. Patient and doctor roles, request/accept connections, live vitals and chat, all secured with Supabase row-level security. `React Native` `Expo` `Supabase Realtime + RLS`
 
+## Open source
+
+- **AgentBus**: [merged PR](https://github.com/StaysUp/agentbus-cockpit/pull/2) to an AI agent cockpit (React, TypeScript), adding export progress and Cancel, with tests.
+- **DuckDB**: [merged docs PR](https://github.com/duckdb/duckdb-web/pull/7973) adding a RustFS import guide, tested on DuckDB 2.0.1 and 1.4.5.
+
 ## Stack
 
-- **Backend:** Go, TypeScript / Node.js, C# / .NET, PHP / Laravel, Python, Java / Spring Boot
-- **Data and queues:** Redis Streams, MariaDB / MySQL, PostgreSQL, SQLite, Prisma
+- **Backend:** Go, TypeScript / Node.js, C# / .NET, PHP / Laravel, Python, Java / Spring Boot, GraphQL, OAuth 2.0, EF Core, Hangfire
+- **Data and queues:** Redis Streams, Valkey, MariaDB / MySQL, PostgreSQL, SQLite, Prisma
 - **Security:** SPF / DKIM / DMARC, MIME parsing, phishing detection, fuzz testing, row-level security
 - **Infra:** Docker, GitHub Actions, Prometheus, Grafana, Graylog, S3-compatible storage, Vercel, Railway, Node-RED
 - **AI:** OpenAI, Groq, Gemini, Vercel AI SDK, schema-constrained structured output, evaluation on dev/holdout data
