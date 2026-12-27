@@ -2,7 +2,7 @@
 
 Backend & AI engineer. I build systems that run in production, not just in demos: AI pipelines, reliable distributed backends, and email security.
 
-I'm a Software Engineer (Integrations) at Rinkit, where I build sales-channel integrations for an in-house order and warehouse ERP (.NET, PostgreSQL, React). I shipped the Shopify integration to production in my first three weeks: OAuth onboarding, order and SKU sync over GraphQL, webhooks with scheduled reconciliation, refunds with duplicate-send protection, and a distributed rate limiter on Valkey. Next up: Mirakl marketplaces.
+I'm a Software Engineer (Integrations) at Rinkit, where I build sales-channel integrations for an in-house order and warehouse ERP (.NET, PostgreSQL, React). I shipped the Shopify integration to production in my first three weeks: OAuth onboarding, order and SKU sync over GraphQL, webhooks with scheduled reconciliation, refunds with duplicate-send protection, and a distributed rate limiter on Valkey. I'm now extending the platform to Mirakl marketplaces.
 
 Before that I was the sole backend engineer at [BrandsGateway](https://brandsgateway.com), a B2B luxury fashion marketplace, from April 2023 to December 2026. I built the LLM-powered pipeline (GPT-4o) that imports products from 15+ international vendors and cleans and writes content for 10,000+ SKUs a day. It recovers from failures on its own, isolates state per product, keeps versioned rollback on S3-compatible storage, and logs everything to Graylog.
 
