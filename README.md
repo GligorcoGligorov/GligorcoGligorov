@@ -1,6 +1,6 @@
 # Gligorco Gligorov
 
-Backend & AI engineer. I build systems that run in production, not just in demos: AI pipelines, reliable distributed backends, and email security.
+Full-Stack & AI product engineer. I build systems that run in production, not just in demos: AI pipelines, reliable distributed backends, and email security.
 
 I'm a Software Engineer (Integrations) at Rinkit, where I build sales-channel integrations for an in-house order and warehouse ERP (.NET, PostgreSQL, React). I shipped the Shopify integration to production in my first three weeks: OAuth onboarding, order and SKU sync over GraphQL, webhooks with scheduled reconciliation, refunds with duplicate-send protection, and a distributed rate limiter on Valkey. I'm now extending the platform to Mirakl marketplaces.
 
